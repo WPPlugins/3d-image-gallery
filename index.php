@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Image Gallery
  * Description: Create and display photo gallery/photo album
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'BIGB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.0' );
+define( 'BIGB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.1' );
 define( 'BIGB_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Generate Styles
@@ -66,7 +66,7 @@ class BIGBImageGallery{
 		] );
 		$imageGalleryStyle::addStyle( "#bigbImageGallery-$cId .bigbImageGallery .galleryItem", [
 			'height' => $itemHeight,
-			$background['styles'] ?? 'linear-gradient(#ff5f6d, #ffc371)' => '',
+			$background['styles'] ?? 'background: linear-gradient(#ff5f6d, #ffc371)' => '',
 			'box-shadow' => $shadow['styles'] ?? '0 4px 4px 0 #000a1459'
 		] );
 		$imageGalleryStyle::addStyle( "#bigbImageGallery-$cId .bigbImageGallery .galleryItem:hover", [
@@ -82,6 +82,8 @@ class BIGBImageGallery{
 		ob_start(); ?>
 		<div class='wp-block-bigb-image-gallery align<?php echo esc_attr( $align ); ?>' id='bigbImageGallery-<?php echo esc_attr( $cId ) ?>' data-gallery='<?php echo wp_json_encode( [ 'gallery' => $gallery, 'slideSpeed' => $slideSpeed, 'columns' => $columns ] ); ?>'>
 			<style>
+				<?php echo !empty( $titleTypo['googleFontLink'] ) ? "@import url(". esc_url( $titleTypo['googleFontLink'] ) .");" : ''; ?>
+				<?php echo !empty( $subtitleTypo['googleFontLink'] ) ? "@import url(". esc_url( $subtitleTypo['googleFontLink'] ) .");" : ''; ?>
 				<?php echo wp_kses( $imageGalleryStyle::renderStyle(), [] ); ?>
 
 				<?php foreach ( $gallery as $index => $item ) {
