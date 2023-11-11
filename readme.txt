@@ -1,10 +1,10 @@
-=== Image Gallery block - Create and display photo gallery/photo album ===
+=== Image Gallery block - Create and display photo gallery/photo album. ===
 Contributors: abuhayat, charlescormier
-Donate link: https://gum.co/wpdonate/
+Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, gallery, image gallery, image slider, Gutenberg block
-Requires at least: 5.0+
-Tested up to: 6.0
-Stable tag: 1.0.4
+Requires at least: 5.3+
+Tested up to: 6.4.1
+Stable tag: 1.0.5
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -13,7 +13,7 @@ Create and display photo gallery/photo album.
 
 == Description ==
 
-Image Gallery is a lightweight and powerful image gallery with a lots of advanced options to create responsive image galleries with beautiful popup.
+Image Gallery is a lightweight and powerful image gallery with lots of advanced options to create responsive image galleries with beautiful popups.
 
 
 **[Demos](https://bblockswp.com/demo/b-image-gallery/)**
@@ -24,16 +24,16 @@ Image Gallery is a lightweight and powerful image gallery with a lots of advance
 
 
 = How to use =
-- First install the Image Gallery plugin
-- Add the Image Gallery from the block category called "Widgets" in Gutenberg editor.
-- You can change block settings from the right side settings sidebar.
+- First, install the Image Gallery plugin
+- Add the Image Gallery from the block category called "Widgets" in the Gutenberg editor.
+- You can change block settings from the right-side settings sidebar.
 - Enjoy!
 
 * For installation help click on Installation Tab
 
 
 = Feedback =
-- Liked that plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
 = ⭐ Check out the Parent Plugin of this plugin- =
@@ -43,15 +43,15 @@ Image Gallery is a lightweight and powerful image gallery with a lots of advance
 
 = ⭐ Check out our other WordPress Plugins- =
 
-🔥 **[Html5 Audio Player](https://audioplayerwp.com/)** – Best audio player plugin for WordPress.
+🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
 
-🔥 **[Html5 Video Player](https://wpvideoplayer.com/)** – Best video player plugin for WordPress.
+🔥 **[Html5 Video Player](https://bplugins.com/products/html5-video-player)** – Best video player plugin for WordPress.
 
-🔥 **[PDF Poster](http://pdfposter.com/)** – A fully-featured PDF Viewer Plugin for WordPress.
+🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[StreamCast](https://wordpress.org/plugins/streamcast)** – A fully-featured Radio Player Plugin for WordPress.
+🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
 
-🔥 **[3D Viewer](https://3d-viewer.bplugins.com/)** – Display interactive 3D models on the webs.
+🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
 
 
 == Installation ==
@@ -99,16 +99,19 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 1. Settings
 2. Image Gallery - Default
-3. Image Gallery -  Full Width
+3. Image Gallery - Full Width
 
 
 == Changelog ==
+
+= 1.0.5 =
+* Add translate feature
 
 = 1.0.4 =
 * Fix Render Issue
 
 = 1.0.3 =
-* Fix issue.
+* Fix the issue.
 
 = 1.0.2 =
 * Performance improvements.
@@ -122,11 +125,14 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Upgrade Notice ==
 
+= 1.0.5 =
+* Add translate feature
+
 = 1.0.4 =
 * Fix Render Issue
 
 = 1.0.3 =
-* Fix issue.
+* Fix the issue.
 
 = 1.0.2 =
 * Performance improvements.

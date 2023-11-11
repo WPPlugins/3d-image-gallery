@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Image Gallery - Block
  * Description: Create and display photo gallery/photo album
- * Version: 1.0.4
+ * Version: 1.0.5
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'BIGB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.4' );
+define( 'BIGB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.5' );
 define( 'BIGB_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Image Gallery
@@ -39,8 +39,11 @@ class BIGBImageGallery{
 	function render( $attributes ){
 		extract( $attributes );
 
+		$className = $className ?? '';
+		$bigbBlockClassName = 'wp-block-bigb-image-gallery ' . $className . ' align' . $align;
+
 		ob_start(); ?>
-		<div class='wp-block-bigb-image-gallery align<?php echo esc_attr( $align ); ?>' id='bigbImageGallery-<?php echo esc_attr( $cId ) ?>' data-attributes='<?php echo esc_attr( wp_json_encode( $attributes ) ); ?>'></div>
+		<div class='<?php echo esc_attr( $bigbBlockClassName ); ?>' id='bigbImageGallery-<?php echo esc_attr( $cId ) ?>' data-attributes='<?php echo esc_attr( wp_json_encode( $attributes ) ); ?>'></div>
 
 		<?php return ob_get_clean();
 	} // Render
