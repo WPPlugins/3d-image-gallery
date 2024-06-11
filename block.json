@@ -121,13 +121,21 @@
 		"titleTypo": {
 			"type": "object",
 			"default": {
-				"fontSize": 48
+				"fontSize": {
+					"desktop": 48,
+					"tablet": 40,
+					"mobile": 32
+				}
 			}
 		},
 		"subtitleTypo": {
 			"type": "object",
 			"default": {
-				"fontSize": 20
+				"fontSize": {
+					"desktop": 20,
+					"tablet": 18,
+					"mobile": 16
+				}
 			}
 		}
 	},
@@ -148,6 +156,5 @@
 			}
 		}
 	},
-	"editorScript": "file:dist/editor.js",
-	"script": "file:dist/script.js"
+	"editorScript": "file:dist/editor.js"
 }
