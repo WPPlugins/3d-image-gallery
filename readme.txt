@@ -1,15 +1,15 @@
-=== Image Gallery block - Create and display photo gallery/photo album. ===
-Contributors: bplugins, abuhayat, charlescormier
+=== Image Gallery Block – Create and Display Photo Galleries ===
+Contributors: bplugins, himur98, abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, gallery, image gallery, image slider, Gutenberg block
-Requires at least: 6.2+
-Tested up to: 6.5.4
-Stable tag: 1.0.6
+Requires at least: 6.5+
+Tested up to: 6.8.1
+Stable tag: 1.0.7
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Create and display photo gallery/photo album.
+Create and Display Photo Galleries.
 
 == Description ==
 
@@ -66,7 +66,7 @@ Image Gallery is a lightweight and powerful image gallery with lots of advanced 
 = Download & Upload: =
 1. Download the **Image Gallery** plugin (*.zip file*)
 2. In your admin area, go to the Plugins menu and click on **Add New**
-3. Click on **Upload Plugin** and choose the **`b-image-gallery.zip`** file and click on **Install Now**
+3. Click on **Upload Plugin** and choose the **`3d-image-gallery.zip`** file and click on **Install Now**
 4. Activate the plugin and Enjoy!
 
 = Manually: =
@@ -94,7 +94,7 @@ You can use unlimited times as you want.
 
 = Where can I get support? =
 
-You can post your questions on the [support forum here](https://wordpress.org/support/plugin/b-image-gallery/)
+You can post your questions on the [support forum here](https://wordpress.org/support/plugin/3d-image-gallery/)
 
 
 == Screenshots ==
@@ -106,29 +106,8 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
-= 1.0.6 =
-* Fix Issue
-
-= 1.0.5 =
-* Add translate feature
-
-= 1.0.4 =
-* Fix Render Issue
-
-= 1.0.3 =
-* Fix the issue.
-
-= 1.0.2 =
-* Performance improvements.
-
-= 1.0.1 =
-* Fix Typography
-
-= 1.0.0 =
-* Initial Release
-
-
-== Upgrade Notice ==
+= 1.0.7 - 11 Jun 24 =
+* Fix the image height issue on Firefox
 
 = 1.0.6 =
 * Fix Issue
@@ -149,4 +128,4 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Fix Typography
 
 = 1.0.0 =
-* Initial Release
+* Initial Release.
