@@ -19,7 +19,8 @@ if (! class_exists('bsbAdminMenu')) {
 
         }
 
-        public function adminEnqueueScripts($hook)  {
+        public function adminEnqueueScripts($hook)
+        {
 
             if ('tools_page_3d-image-gallery-dashboard' === $hook) {
                 wp_enqueue_style('ig-admin-style', BIGB_DIR_URL . 'build/admin/admin.css', false, BIGB_PLUGIN_VERSION);
@@ -37,14 +38,16 @@ if (! class_exists('bsbAdminMenu')) {
         {
             $menuIcon = " <svg xmlns='http://www.w3.org/2000/svg' fill='#a7aaad' width='24' height='24' viewBox='0 0 24 24' aria-hidden='true' focusable='false'><path d='M20 4v12H8V4h12m0-2H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8.5 9.67l1.69 2.26 2.48-3.1L19 15H9zM2 6v14c0 1.1.9 2 2 2h14v-2H4V6H2z'></path></svg>";
 
+
             add_submenu_page(
                 "tools.php",
                 __('Image Gallery', 'image-gallery'),
                 __('Image Gallery', 'image-gallery'),
                 'manage_options',
                 '3d-image-gallery-dashboard',
-                [$this, 'ig_help_page']
+                [$this, 'ig_help_page'],
             );
+
         }
 
         public function ig_help_page()
@@ -56,6 +59,16 @@ if (! class_exists('bsbAdminMenu')) {
 
         public function get_popular_plugins()
         {
+            // new line start
+            if (! current_user_can('activate_plugins')) {
+                wp_send_json_error(['message' => 'You are not allowed to perform this action.'], 403);
+            }
+
+            if (! isset($_GET['nonce']) || ! wp_verify_nonce(sanitize_text_field($_GET['nonce']), 'wp_rest')) {
+                wp_send_json_error(['message' => 'Invalid nonce or request.'], 400);
+            }
+
+            // new line end
 
             if (! function_exists('plugins_api')) {
                 require_once ABSPATH . 'wp-admin/includes/plugin-install.php';
@@ -71,6 +84,13 @@ if (! class_exists('bsbAdminMenu')) {
 
         public function get_active_plugins()
         {
+
+            // new line start
+            if (! current_user_can('activate_plugins')) {
+                wp_send_json_error(['message' => 'You are not allowed to perform this action.'], 403);
+            }
+            // new line end
+
             if (! isset($_GET['nonce']) || ! wp_verify_nonce(sanitize_text_field($_GET['nonce']), 'wp_rest')) {
                 wp_send_json_error(['message' => 'Invalid nonce or request.'], 400);
             }
@@ -123,6 +143,12 @@ if (! class_exists('bsbAdminMenu')) {
 
         public function activated_plugin()
         {
+            // new line start
+            if (! current_user_can('activate_plugins')) {
+                wp_send_json_error(['message' => 'You are not allowed to perform this action.'], 403);
+            }
+            // new line end
+
             // Verify nonce
             if (! isset($_GET['nonce']) || ! wp_verify_nonce(sanitize_text_field($_GET['nonce']), 'wp_rest')) {
                 wp_send_json_error(['message' => 'Invalid nonce or request.'], 400);

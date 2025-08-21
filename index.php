@@ -2,8 +2,8 @@
 
 /**
  * Plugin Name: Image Gallery - Block
- * Description: Create and display photo gallery/photo album
- * Version: 1.0.7
+ * Description: Create and Display Photo Galleries.
+ * Version: 2.0.0
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3

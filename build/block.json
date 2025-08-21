@@ -2,7 +2,7 @@
   "apiVersion": 2,
   "name": "bigb/image-gallery",
   "title": "Image Gallery",
-  "description": "Create and display photo gallery/photo album.",
+  "description": "Create and Display Photo Galleries",
   "category": "widgets",
   "keywords": [
     "gallery",
