@@ -1,10 +1,10 @@
 === Image Gallery Block – Create and Display Photo Galleries ===
-Contributors: bplugins, himur98, abuhayat, charlescormier
+Contributors: bplugins, himur98, abuhayat, charlescormier, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, gallery, image gallery, image slider, Gutenberg block
 Requires at least: 6.5+
 Tested up to: 6.8.1
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -133,6 +133,9 @@ Please report security bugs found in the source code of the Image Gallery block 
 
 
 == Changelog ==
+
+= 2.0.2 - 04 Nov 25 =
+* SDK updated
 
 = 2.0.1 - 21 Aug 25 =
 * Plugin activation fatal error fixed

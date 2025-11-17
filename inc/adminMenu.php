@@ -130,17 +130,17 @@ if (! class_exists('igbAdminMenu')) {
                 // Display notice with activation button
                 ?>
                 <div class="notice notice-success is-dismissible bblocks-notice">
-                    <p><?php esc_html_e(" $cleaned_string plugin was successfully installed.", 'bblocks-admin-bar'); ?></p>
+                    <p><?php esc_html_e(" $cleaned_string plugin was successfully installed.", 'image-gallery'); ?></p>
                     <p>
                         <a href="<?php echo esc_url($activation_url); ?>" class="button button-primary">
-                            <?php esc_html_e('Activate Plugin', 'bblocks-admin-bar'); ?>
+                            <?php esc_html_e('Activate Plugin', 'image-gallery'); ?>
                         </a>
                     </p>
                 </div>
                 <?php
             }
         }
-
+  
         public function activated_plugin()
         {
             // new line start

@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Image Gallery - Block
  * Description: Create and Display Photo Galleries.
- * Version: 2.0.1
+ * Version: 2.0.2
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -31,7 +31,7 @@ if ( function_exists( 'ig_fs' ) ) {
      * `function_exists` CALL ABOVE TO PROPERLY WORK.
      */
     // Constant
-    define( 'BIGB_PLUGIN_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.7' ) );
+    define( 'BIGB_PLUGIN_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '2.0.2' ) );
     define( 'BIGB_DIR_URL', plugin_dir_url( __FILE__ ) );
     define( 'BIGB_DIR_PATH', plugin_dir_path( __FILE__ ) );
     define( 'BIGB_HAS_PRO', file_exists( dirname( __FILE__ ) . '/freemius/start.php' ) );
@@ -52,7 +52,7 @@ if ( function_exists( 'ig_fs' ) ) {
                     'slug'                => '3d-image-gallery',
                     'type'                => 'plugin',
                     'public_key'          => 'pk_b2e7f3ea20771578177abd884c97d',
-                    'is_premium'          => true,
+                    'is_premium'          => false,
                     'premium_suffix'      => 'Pro',
                     'has_premium_version' => true,
                     'has_addons'          => false,
