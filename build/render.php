@@ -14,5 +14,6 @@ if (false === $json_attributes) {
 ?>
 
 <div <?php echo get_block_wrapper_attributes(); ?> id="<?php echo esc_attr($id); ?>"
-    data-attributes='<?php echo esc_attr($json_attributes); ?>'>
+    data-attributes="<?php echo esc_attr($json_attributes); ?>"
+    data-pipecheck="<?php echo esc_attr(ig_IsPremium()); ?>">
 </div>

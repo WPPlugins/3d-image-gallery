@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Image Gallery - Block
  * Description: Create and Display Photo Galleries.
- * Version: 2.0.2
+ * Version: 2.0.3
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -31,7 +31,7 @@ if ( function_exists( 'ig_fs' ) ) {
      * `function_exists` CALL ABOVE TO PROPERLY WORK.
      */
     // Constant
-    define( 'BIGB_PLUGIN_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '2.0.2' ) );
+    define( 'BIGB_PLUGIN_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '2.0.3' ) );
     define( 'BIGB_DIR_URL', plugin_dir_url( __FILE__ ) );
     define( 'BIGB_DIR_PATH', plugin_dir_path( __FILE__ ) );
     define( 'BIGB_HAS_PRO', file_exists( dirname( __FILE__ ) . '/freemius/start.php' ) );
@@ -88,40 +88,15 @@ if ( function_exists( 'ig_fs' ) ) {
     class BIGBImageGallery {
         function __construct() {
             add_action( 'init', [$this, 'onInit'] );
-            add_action( 'wp_ajax_ig_PremiumChecker', [$this, 'ig_PremiumChecker'] );
-            add_action( 'wp_ajax_nopriv_ig_PremiumChecker', [$this, 'ig_PremiumChecker'] );
-            add_action( 'admin_init', [$this, 'registerSettings'] );
-            add_action( 'rest_api_init', [$this, 'registerSettings'] );
-        }
-
-        function ig_PremiumChecker() {
-            $nonce = sanitize_text_field( $_POST['_wpnonce'] ?? null );
-            if ( !wp_verify_nonce( $nonce, 'wp_ajax' ) ) {
-                wp_send_json_error( 'Invalid Request' );
-            }
-            wp_send_json_success( [
-                'isPipe' => ig_IsPremium(),
-            ] );
-        }
-
-        function registerSettings() {
-            register_setting( 'ig_Utils', 'ig_Utils', [
-                'show_in_rest'      => [
-                    'name'   => 'ig_Utils',
-                    'schema' => [
-                        'type' => 'string',
-                    ],
-                ],
-                'type'              => 'string',
-                'default'           => wp_json_encode( [
-                    'nonce' => wp_create_nonce( 'wp_ajax' ),
-                ] ),
-                'sanitize_callback' => 'sanitize_text_field',
-            ] );
+            add_action( 'enqueue_block_editor_assets', [$this, 'igbEnqueueBlockEditorAssets'] );
         }
 
         function onInit() {
             register_block_type( __DIR__ . '/build' );
+        }
+
+        function igbEnqueueBlockEditorAssets() {
+            wp_add_inline_script( 'bigb-image-gallery-editor-script', 'const igbpipecheck =  ' . wp_json_encode( ig_IsPremium() ) . ';', 'before' );
         }
 
     }
