@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, gallery, image gallery, image slider, Gutenberg block
 Requires at least: 6.5+
 Tested up to: 6.8.1
-Stable tag: 2.0.3
+Stable tag: 2.1.4
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -133,6 +133,10 @@ Please report security bugs found in the source code of the Image Gallery block 
 
 
 == Changelog ==
+
+= 2.1.4 - 13 Jan 26 =
+* Added: New Features
+* Fixed: Theme Change Tooltip Issue
 
 = 2.0.2 - 18 Nov 25 =
 * Added: Inline Script

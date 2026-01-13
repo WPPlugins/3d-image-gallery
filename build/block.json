@@ -1,5 +1,6 @@
 {
   "apiVersion": 2,
+  "version": "2.1.4",
   "name": "bigb/image-gallery",
   "title": "Image Gallery",
   "description": "Create and Display Photo Galleries",
@@ -175,7 +176,6 @@
   },
   "editorScript": [
     "file:./index.js",
-    "file:./admin/admin.js",
     "wp-api"
   ],
   "editorStyle": "file:./index.css",
