@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Image Gallery - Block
  * Description: Create and Display Photo Galleries.
- * Version: 2.1.4
+ * Version: 2.1.5
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -94,6 +94,42 @@ if ( function_exists( 'ig_fs' ) ) {
 
         function onInit() {
             register_block_type( __DIR__ . '/build' );
+            // Register frontend scripts for conditional loading
+            $build_path = plugin_dir_path( __FILE__ ) . 'build/';
+            $build_url = plugin_dir_url( __FILE__ ) . 'build/';
+            // Core View
+            if ( file_exists( $build_path . 'view.asset.php' ) ) {
+                $asset_file = (include $build_path . 'view.asset.php');
+                wp_register_script(
+                    'bigb-image-gallery-view',
+                    $build_url . 'view.js',
+                    $asset_file['dependencies'],
+                    $asset_file['version'],
+                    true
+                );
+            }
+            // Swiper View
+            if ( file_exists( $build_path . 'view-swiper.asset.php' ) ) {
+                $asset_file = (include $build_path . 'view-swiper.asset.php');
+                wp_register_script(
+                    'bigb-image-gallery-view-swiper',
+                    $build_url . 'view-swiper.js',
+                    $asset_file['dependencies'],
+                    $asset_file['version'],
+                    true
+                );
+            }
+            // GSAP View
+            if ( file_exists( $build_path . 'view-gsap.asset.php' ) ) {
+                $asset_file = (include $build_path . 'view-gsap.asset.php');
+                wp_register_script(
+                    'bigb-image-gallery-view-gsap',
+                    $build_url . 'view-gsap.js',
+                    $asset_file['dependencies'],
+                    $asset_file['version'],
+                    true
+                );
+            }
         }
 
         function igbEnqueueBlockEditorAssets() {

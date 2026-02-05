@@ -180,6 +180,5 @@
   ],
   "editorStyle": "file:./index.css",
   "style": "file:./view.css",
-  "render": "file:./render.php",
-  "script": "file:./view.js"
+  "render": "file:./render.php"
 }
