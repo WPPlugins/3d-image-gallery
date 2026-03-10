@@ -1,54 +1,70 @@
 === Image Gallery Block – Create and display photo gallery/photo album. ===
-Contributors: bplugins, himur98, abuhayat, charlescormier, freemius
-Donate link: https://www.buymeacoffee.com/abuhayat
-Tags: block, gallery, image gallery, image slider, Gutenberg block
-Requires at least: 6.5+
-Tested up to: 6.9
-Stable tag: 2.2.7
+Contributors: bplugins, himur98, abuhayat, charlescormier
+Donate link: https://www.buymeacoffee.com
+Tags: image gallery, gallery block, photo gallery, image slider, masonry gallery
+Requires at least: 6.5
+Tested up to: 6.7
+Stable tag: 2.2.8
 Requires PHP: 7.1
 License: GPLv3 or later
-License URI: http://www.gnu.org/licenses/gpl-3.0.html
+License URI: http://www.gnu.org
 
-Create and display photo gallery/photo album.
+Image Gallery Block helps you create responsive photo galleries, masonry layouts, and 3D sliders. Offers professional layouts and lightbox effects.
 
 == Description ==
 
-Image Gallery is a lightweight, powerful WordPress block for creating responsive galleries with beautiful popups. Free offers basic styling and management for Default and Style One; Pro unlocks advanced styles, image, card, and button customization.
+[Image Gallery Block](https://bplugins.com/products/3d-image-gallery/) is a lightweight Gutenberg plugin that helps you create responsive image galleries and photo albums in WordPress with ease. Display images in elegant grid layouts, stylish cards, or interactive sliders—all directly inside the WordPress block editor.
 
+[Image Gallery Block](https://bplugins.com/products/3d-image-gallery/) | [Pricing](https://bplugins.com/products/3d-image-gallery/pricing/) | [Support](https://bplugins.com/support/)| [Demo](https://bblockswp.com/demo/image-gallery-default/)
 
-**[Image Gallery](https://bplugins.com/products/3d-image-gallery/) | [Demos](https://bblockswp.com/demo/image-gallery-default/)**
+Whether you want to build a photography portfolio, product gallery, blog image showcase, or visual storytelling page, this gallery block makes it simple to organize and present images with modern layouts and popup lightboxes.
 
+The plugin works seamlessly with the Gutenberg block editor, allowing you to create professional image galleries without coding.
 
-= Features For Free =
-- Add, remove, duplicate, and edit gallery item titles, subtitles, and images for styleDefault.
-- Configure gallery background (gradient) and shadow/hover shadow (offset, blur, spread, color) for styleDefault.
-- Customize title and subtitle font sizes (desktop, tablet, mobile) for styleDefault.
-- Adjust columns (1–6), column gap, and row gap per device for styleDefault.
-- Set title/description font, color, and title margin for styleOne.
-- Toggle and format date display (e.g., MM-DD-YYYY) with a date picker for styleOne.
-- Configure card shadow, hover shadow, and modal title/description font and color for styleOne.
+=== Key Features – Free Version ===
+- **Easy Image Gallery Creation**: Quickly create and display photo galleries or photo albums directly inside the Gutenberg editor.
+- **Responsive Gallery Layouts**: Choose from Classic Grid and Polaroid styles that automatically adapt to desktop, tablet, and mobile devices.
+- **Built-in Lightbox Popup**: Allow visitors to open images in a clean popup lightbox for a better viewing experience.
+- **Flexible Grid Controls**: Adjust gallery columns (1–6) and spacing to create responsive image gallery layouts.
+- **Image & Content Management**: Add, remove, duplicate, and edit gallery images, titles, and subtitles easily.
+- **Typography Controls**: Customize text sizes for titles and subtitles with responsive settings for desktop, tablet, and mobile.
+- **Styling Options**: Design gallery cards using gradients, shadows, and hover effects.
+- **Date Display Controls**: Show or hide image dates and format them using the built-in date picker.
+- **Device Responsive Settings**: Optimize gallery layouts separately for desktop, tablet, and mobile devices.
+- **Lightweight Gutenberg Block**: Built for the block editor with clean code for fast loading and smooth performance.
 
+=== Image Gallery Block Pro – Unlock Advanced Gallery Layouts ===
+The [Pro version](https://bplugins.com/products/3d-image-gallery/) adds advanced layouts, enhanced design controls, and interactive gallery experiences for creating modern and visually engaging WordPress image galleries.
 
-= Features For Pro =
-- Access premium gallery styles (styleTwo, styleThree, styleFour, styleFive, styleSix, styleSeven) for diverse layouts.
-- Add, remove, and sort images with a sortable design for premium styles.
-- Customize title font, color, margin, overlay, and padding for styleTwo, styleThree, styleFour, styleFive.
-- Set image border radius, overlay color, shadow, hover shadow, size, and gap for styleTwo, styleThree, styleFive, styleSix.
-- Adjust card border radius, shadow, width, height, gap, and alignment for styleFour.
-- Configure button icons, colors, border radius, size, and positioning for styleSeven.
-- Customize container background, border radius, margin, padding, width, height, and slider height for premium styles.
+== What’s Included in the Pro Version? ==
 
+- **Advanced Gallery Layouts**: Create beautiful gallery designs including Masonry, Dynamic Motion, 3D Parallax, and Hexagonal layouts.
+- **Interactive 3D Slider Galleries**: Display images in engaging 3D slider galleries with navigation controls.
+- **Drag-and-Drop Image Sorting**: Organize gallery images easily using sortable drag-and-drop controls.
+- **Custom Overlay Effects**: Design stylish hover overlays with adjustable colors, margins, and padding.
+- **Card Design Customization**: Control card borders, radius, widths, and layout appearance.
+- **Button & Element Positioning**: Adjust button placement and alignment for better gallery interaction.
+- **Global Container Controls**: Customize gallery containers with advanced background, margin, and padding settings.
+- **Enhanced Design Flexibility**: Fine-tune every element of your gallery for a fully customized look.
 
-= How to use =
-- First, install the Image Gallery plugin
-- Add the Image Gallery from the block category called "Widgets" in the Gutenberg editor.
-- You can change block settings from the right-side settings sidebar.
-- Enjoy!
+[Try the Image Gallery Block](https://bplugins.com/products/3d-image-gallery/pricing/) – Unlock all premium features now!
+
+=== How to Use Image Gallery Block – Step-by-Step Guide ===
+
+Getting started with the Image Gallery Block is quick and easy!
+
+== Step-by-Step Instructions ==
+1. Install and activate the Image Gallery Block plugin.
+2. Open the WordPress Gutenberg editor.
+3. Click the “+” block inserter.
+4. Search for Image Gallery and add the block.
+5. Upload images and customize the gallery layout from the block settings panel.
 
 * For installation help click on Installation Tab
 
+[Live Demo](https://bblockswp.com/demo/image-gallery-default/) | [Get Image Gallery Block PRO](https://bplugins.com/products/3d-image-gallery/pricing/)
 
-= Feedback =
+=== Feedback ===
 - Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
@@ -132,6 +148,9 @@ Please report security bugs found in the source code of the Image Gallery block 
 
 
 == Changelog ==
+
+= 2.2.8 - 05 Feb 26 =
+* Fixed: Product landing page link not working
 
 = 2.2.7 - 26 Feb 26 =
 * Fixed: Freemius Lite SDK Security Vulnerability
