@@ -1,10 +1,10 @@
 === Image Gallery Block – Create and display photo gallery/photo album. ===
-Contributors: bplugins, himur98, abuhayat, charlescormier
+Contributors: bplugins, himur98, abuhayat, charlescormier, freemius
 Donate link: https://www.buymeacoffee.com
-Tags: image gallery, gallery block, photo gallery, image slider, masonry gallery
+Tags: image gallery block, gallery block, photo gallery, image slider, masonry gallery
 Requires at least: 6.5
 Tested up to: 6.7
-Stable tag: 2.2.8
+Stable tag: 2.2.9
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org
@@ -149,6 +149,9 @@ Please report security bugs found in the source code of the Image Gallery block 
 
 == Changelog ==
 
+= 2.2.9 - 15 Mar 26 =
+* Fixed: Premium Overlay Issue
+
 = 2.2.8 - 05 Feb 26 =
 * Fixed: Product landing page link not working
 
@@ -205,6 +208,9 @@ Please report security bugs found in the source code of the Image Gallery block 
 
 
 == Upgrade Notice ==
+
+= 2.2.9 - 15 Mar 26 =
+* Fixed: Premium Overlay Issue
 
 = 2.2.7 - 26 Feb 26 =
 * Fixed: Freemius Lite SDK Security Vulnerability
