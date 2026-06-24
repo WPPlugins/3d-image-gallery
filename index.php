@@ -2,7 +2,9 @@
 /**
  * Plugin Name: Image Gallery - Block
  * Description: Create and Display Photo Galleries.
- * Version: 2.2.10
+ * Version: 2.2.11
+ * Tested up to: 7.0
+ * Requires PHP: 7.4
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -21,7 +23,7 @@ if (! defined('ABSPATH')) {
         ig_fs()->set_basename( false, __FILE__ );
     } else {
 	// Constant
-	define('BIGB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '2.2.9');
+	define('BIGB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '2.2.11');
 	define('BIGB_DIR_URL', plugin_dir_url(__FILE__));
 	define('BIGB_DIR_PATH', plugin_dir_path(__FILE__));
 	define('BIGB_HAS_PRO', file_exists(BIGB_DIR_PATH . 'vendor/freemius/start.php'));
