@@ -2,7 +2,7 @@
 Contributors: bplugins, himur98, abuhayat, freemius
 Tags: gallery, image gallery, photo gallery, masonry gallery, lightbox
 Tested up to: 7.1
-Stable tag: 2.4.0
+Stable tag: 2.4.1
 Requires PHP: 7.4
 Requires at least: 6.5
 Donate link: https://www.buymeacoffee.com/abuhayat
@@ -64,7 +64,7 @@ Need more? Pro unlocks advanced layouts including Masonry, Dynamic Motion, 3D Pa
 - **Card Design Customization:** Control card borders, radius, widths, and layout appearance.
 - **Button & Element Positioning:** Fine-tune button placement and alignment.
 - **Global Container Controls:** Advanced background, margin, and padding settings.
-- **Media Highlights Story Albums:** Facebook-style story albums that group photos and videos, opening in a full-screen auto play story viewer.
+- **Media Highlights Story Albums:** Facebook-style story albums that group photos and videos, opening in a full-screen autoplay story viewer.
 - **Priority Support:** Faster assistance and updates.
 
 [**Try Image Gallery Block Pro**](https://bplugins.com/products/3d-image-gallery/pricing/) – unlock all premium features now!
@@ -125,7 +125,7 @@ Did you like this plugin? Do you have a feature request? [Please share your feed
 2. Go to **Plugins → Add New → Upload Plugin**, upload `3d-image-gallery.zip`, and click **Install Now**.
 3. Activate the plugin through the **Plugins** menu in WordPress.
 
-**Using the short code (for reusable galleries):**
+**Using the shortcode (for reusable galleries):**
 
 1. Go to **Image Gallery → Add New** in your admin menu.
 2. Build the gallery and click **Publish**.
@@ -256,6 +256,12 @@ As the external service functionality is handled by bpl-tools as a third-party l
 
 == Changelog ==
 
+= 2.4.1 - 13 October 2026 =
+* Update: Freemius SDK updated to 2.13.5.
+* Fix: After activating the plugin, the page no longer says you are not allowed to access it. The Freemius opt-in now opens first, then the first page of the plugin.
+* Fix: The Freemius opt-in for Image Gallery now opens its own dashboard instead of an error page.
+* Fix: Code checked with the WordPress.org Plugin Check. Output escaping and form data notes are cleaned up.
+
 = 2.4.0 - 20 September 2026 =
 * New (Pro): Media Highlights — Facebook-style story albums that group your photos and videos into swipeable, autoplay stories with a full-screen story viewer. Available in the Pro version.
 * **New — reusable galleries and a shortcode.** There is now an **Image Gallery** post type: build a gallery once, publish it, and place it with `[image_gallery id=123]` anywhere a shortcode works — a widget, a page-builder row, a theme template, or six different pages at once. Edit the gallery and every copy updates. The list table has a **Shortcode** column you click to copy. Putting the block straight into a page works exactly as before.
@@ -283,6 +289,8 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * Fixed: block asset caching now uses the plugin's real version instead of a static fallback, so gallery styles update immediately after a plugin update instead of waiting on a stale browser cache.
 * New: activating the plugin now takes you straight to the Help & Demos page, so onboarding starts immediately instead of leaving you on the plugins list.
 * Fixed: an update package built with the wrong internal name could install as a separate copy of the plugin instead of replacing the existing one, which then showed as "Plugin could not be activated because it triggered a fatal error." Update packages are now always named to match.
+* Improved: the Help & Demos link in the admin sidebar is now highlighted, so it is easier to spot.
+* Improved: cards on the Demos page now show a soft tint of their category color at rest, not only on hover, so related demos are easier to tell apart at a glance.
 
 = 2.3.0 - 30 Jun 26 =
 * Added: New Admin Dashboard UI with improved layout and user experience.
@@ -303,12 +311,12 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * Added: New Dashboard.
 
 = 2.1.5 - 14 Jan 26 =
-* Added: New Screenshots
-* Fixed: Frontend View Issue
+* Added: New Screenshots.
+* Fixed: Frontend View Issue.
 
 = 2.1.4 - 13 Jan 26 =
-* Added: New Features
-* Fixed: Theme Change Tooltip Issue
+* Added: New Features.
+* Fixed: Theme Change Tooltip Issue.
 
 = 2.0.2 - 18 Nov 25 =
 * Added: Inline Script
@@ -323,25 +331,25 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * Added Seven New Styles
 
 = 1.0.7 - 11 Jun 24 =
-* Fix the image height issue on Firefox
+* Fixed the image height issue on Firefox
 
 = 1.0.6 =
 * Fix Issue
 
 = 1.0.5 =
-* Add translate feature
+* Add translation feature
 
 = 1.0.4 =
 * Fix Render Issue
 
 = 1.0.3 =
-* Fix the issue
+* Fix the issue.
 
 = 1.0.2 =
-* Performance improvements
+* Performance improvements.
 
 = 1.0.1 =
 * Fix Typography
 
 = 1.0.0 =
-* Initial Release
+* Initial Release.
