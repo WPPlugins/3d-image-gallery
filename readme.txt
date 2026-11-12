@@ -2,7 +2,7 @@
 Contributors: bplugins, himur98, abuhayat, freemius
 Tags: gallery, image gallery, photo gallery, masonry gallery, lightbox
 Tested up to: 7.1
-Stable tag: 2.4.1
+Stable tag: 2.4.2
 Requires PHP: 7.4
 Requires at least: 6.5
 Donate link: https://www.buymeacoffee.com/abuhayat
@@ -162,7 +162,7 @@ Yes. All gallery layouts automatically adapt to desktop, tablet, and mobile devi
 
 = Does Image Gallery Block work with WooCommerce? =
 
-Yes. You can use Image Gallery Block to create product galleries, product showcases, and visual collections on WooCommerce-powered websites.
+Yes. You can use the Image Gallery Block to create product galleries, product showcases, and visual collections on WooCommerce-powered websites.
 
 = Will the gallery slow down my website? =
 
@@ -256,6 +256,9 @@ As the external service functionality is handled by bpl-tools as a third-party l
 
 == Changelog ==
 
+= 2.4.2 - 25 October 2026 =
+* Security: Fixed stored XSS through javascript: gallery item links.
+
 = 2.4.1 - 13 October 2026 =
 * Update: Freemius SDK updated to 2.13.5.
 * Fix: After activating the plugin, the page no longer says you are not allowed to access it. The Freemius opt-in now opens first, then the first page of the plugin.
@@ -343,13 +346,13 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * Fix Render Issue
 
 = 1.0.3 =
-* Fix the issue.
+* Fix the issue
 
 = 1.0.2 =
-* Performance improvements.
+* Performance improvements
 
 = 1.0.1 =
 * Fix Typography
 
 = 1.0.0 =
-* Initial Release.
+* Initial Release
