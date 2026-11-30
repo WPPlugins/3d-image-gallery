@@ -2,7 +2,7 @@
 Contributors: bplugins, himur98, abuhayat, freemius
 Tags: gallery, image gallery, photo gallery, masonry gallery, lightbox
 Tested up to: 7.1
-Stable tag: 2.4.3
+Stable tag: 2.4.4
 Requires PHP: 7.4
 Requires at least: 6.5
 Donate link: https://www.buymeacoffee.com/abuhayat
@@ -256,6 +256,9 @@ As the external service functionality is handled by bpl-tools as a third-party l
 
 == Changelog ==
 
+= 2.4.4 - 30 November 2026 =
+* Fix: Plugins screen: the free plugin's action links no longer appear on the Pro plugin's row.
+
 = 2.4.3 - 17 November 2026 =
 * Improvement: Optimized gallery image loading with responsive image attributes (srcset and sizes) for faster page rendering.
 * Tweak: Enhanced block attribute migration and backward compatibility across gallery styles.
@@ -275,12 +278,12 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * New (Pro): Media Highlights — Facebook-style story albums that group your photos and videos into swipeable, autoplay stories with a full-screen story viewer. Available in the Pro version.
 * **New — reusable galleries and a shortcode.** There is now an **Image Gallery** post type: build a gallery once, publish it, and place it with `[image_gallery id=123]` anywhere a shortcode works — a widget, a page-builder row, a theme template, or six different pages at once. Edit the gallery and every copy updates. The list table has a **Shortcode** column you click to copy. Putting the block straight into a page works exactly as before.
 * **New: the gallery screen keeps the block editor** even on a site where the block editor has been switched off — by the Classic Editor plugin, a "Disable Gutenberg" plugin, or a theme option. The gallery builder IS a block, so on the classic editor that screen was an empty box with no way to build anything. Your posts and pages keep whatever editor you have chosen; only the gallery screen is forced back. If something takes the screen over anyway, it now says so instead of showing an empty box.
-* **New — four ready-made sections.** The block used to arrive from the inserter as three albums with no photographs in them: three empty cards. Four patterns now ship under **Image Galleries** in the inserter: Photo album grid, Polaroid photo wall, Portfolio showcase and Product look book.
+* **New — four ready-made sections.** The block used to arrive from the inserter as three albums with no photographs in them: three empty cards. Four patterns now ship under **Image Galleries** in the inserter: Photo album grid, Polaroid photo wall, Portfolio showcase and Product lookbook.
 * Each arrives finished — heading, copy, columns, gaps, card height and typography already set for the job, with albums that already have photographs in them. Both free styles are used, so Default and Polaroid are discoverable by inserting a section rather than by reading the settings panel.
 * Fixed: the copy-to-clipboard helper for the admin list table shipped with another plugin's text domain, so its two messages could never be translated.
 * **Fixed: the Polaroid photo wall section was empty.** The Polaroid style does not read the album list the Default style uses — it reads its own flat list of photographs — so the bundled section inserted a wall with nothing on it. It now arrives with six framed photographs, each with a caption and a date.
-* **Fixed: the Polaroid wall collapsed into one column.** Its grid takes its column count from the style settings rather than from the block’s own columns setting, and with that unset the CSS came out as `repeat(undefined, ...)`, stacking every frame vertically at full width. The section now sets three columns on desktop, two on tablet, and one on mobile, along with frame size, spacing, and shadow.
-* **Fixed: frame captions could be invisible.** The caption sits on the frame’s white card but took its color from the theme, so on a dark theme it was white on white. Caption, note, and date colors are now set on the frame itself.
+* **Fixed: the Polaroid wall collapsed into one column.** Its grid takes its column count from the style settings rather than from the block’s own columns setting, and with that unset the CSS came out as `repeat(undefined, ...)`, stacking every frame vertically at full width. The section now sets three columns on desktop, two on tablet and one on mobile, along with frame size, spacing and shadow.
+* **Fixed: frame captions could be invisible.** The caption sits on the frame’s white card but took its colour from the theme, so on a dark theme it was white on white. Caption, note and date colours are now set on the frame itself.
 * **Fixed: the tilt of every frame changed on every re-render**, so the whole wall reshuffled while you typed in the editor. Each frame now keeps its own angle.
 * Fixed: a Polaroid gallery whose photographs had been cleared could throw before rendering.
 * **Fixed: the block had no usable inserter preview.** Its example set a `preview` attribute the block does not have, and the albums it previewed were the empty defaults, so hovering the block in the inserter showed three blank cards. It now previews a real gallery.
@@ -294,7 +297,7 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * **New: Right-Click Protection.** An optional setting prevents visitors from right-clicking to save gallery images.
 * **Improved: Accessibility.** Gallery tiles, Polaroid cards, and both lightboxes are now keyboard-operable (Tab, Enter/Space, Escape, Arrow keys), carry proper `role`/`aria-label` attributes, and move focus into and back out of the lightbox correctly for screen reader and keyboard users.
 * **Improved: Image loading.** Gallery and Polaroid thumbnails now lazy-load, and images carry real alt text instead of being decorative-only.
-* Fixed: adding several images to a Default-style gallery in one session (e.g., via Bulk Add) no longer risks a JavaScript error — the gallery's internal item tracking now grows with the gallery instead of staying fixed at its original size.
+* Fixed: adding several images to a Default-style gallery in one session (e.g. via Bulk Add) no longer risks a JavaScript error — the gallery's internal item tracking now grows with the gallery instead of staying fixed at its original size.
 * Fixed: block asset caching now uses the plugin's real version instead of a static fallback, so gallery styles update immediately after a plugin update instead of waiting on a stale browser cache.
 * New: activating the plugin now takes you straight to the Help & Demos page, so onboarding starts immediately instead of leaving you on the plugins list.
 * Fixed: an update package built with the wrong internal name could install as a separate copy of the plugin instead of replacing the existing one, which then showed as "Plugin could not be activated because it triggered a fatal error." Update packages are now always named to match.
@@ -340,25 +343,25 @@ As the external service functionality is handled by bpl-tools as a third-party l
 * Added Seven New Styles
 
 = 1.0.7 - 11 Jun 24 =
-* Fixed the image height issue on Firefox
+* Fix the image height issue on Firefox
 
 = 1.0.6 =
-* Fixed Issue
+* Fix Issue
 
 = 1.0.5 =
-* Added translation feature
+* Add translate feature
 
 = 1.0.4 =
-* Fixed Render Issue
+* Fix Render Issue
 
 = 1.0.3 =
-* Fixed the issue
+* Fix the issue.
 
 = 1.0.2 =
-* Performance improvements
+* Performance improvements.
 
 = 1.0.1 =
-* Fixed Typography
+* Fix Typography
 
 = 1.0.0 =
-* Initial Release
+* Initial Release.
